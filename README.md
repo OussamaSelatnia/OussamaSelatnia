@@ -17,8 +17,7 @@
 
 ## About Me
 
-I’m a Master’s student in RSD at USTHB (Algiers), focused on DevOps and cloud engineering. My Bachelor’s final year project was on a DevOps topic, and I’m now deepening my Linux and Nginx skills.
-
+I’m a Master’s student in RSD at USTHB (Algiers), focused on DevOps and cloud engineering.
 - 🎓 **Education:** Master RSD, USTHB
 - 🔭 **Interests:** DevOps, Cloud Engineering, Observability 
 
