@@ -84,15 +84,6 @@ I’m a Master’s student in RSD at USTHB (Algiers), focused on DevOps and clou
 <!-- Ajoutez : titre, objectif, outils utilisés, lien vers le dépôt -->
 
 
-## Roadmap
-
-- [ ] Strengthen Linux administration
-- [ ] Master Nginx (reverse proxy, load balancing, TLS)
-- [ ] Learn CI/CD with GitHub Actions
-- [ ] Learn Infrastructure as Code (Terraform, Ansible)
-- [ ] Get started with a cloud platform
-
----
 
 ## GitHub Activity
 
