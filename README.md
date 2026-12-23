@@ -1,15 +1,15 @@
 <div align="center">
 
-# Mohamed Oussama Selatnia
+![Mohamed Oussama Selatnia](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&pause=1200&color=2F81F7&center=true&vCenter=true&width=700&lines=Mohamed+Oussama+Selatnia;DevOps+%26+Cloud+Engineering;Networks+and+Distributed+Systems)
 
-### Aspiring DevOps & Cloud Engineer • Master’s Student in RSD @ USTHB
+### Aspiring DevOps & Cloud Engineer • Master’s Student in Networks & Distributed Systems @ USTHB
 
 *Learning to build, deploy and observe reliable systems*
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oussama.selatnia011@gmail.com)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=cHbELM8AAAAJ)
 
-![Profile views](https://komarev.com/ghpvc/?username=OussamaSelatnia&style=for-the-badge&color=0e75b6)
+![Profile views](https://visitor-badge.laobi.icu/badge?page_id=OussamaSelatnia.OussamaSelatnia)
 
 </div>
 
@@ -17,9 +17,9 @@
 
 ## About Me
 
-I’m a Master’s student in RSD at USTHB (Algiers), focused on DevOps and cloud engineering.
+I’m a Master’s student in Networks and Distributed Systems at USTHB (Algiers), focused on DevOps and cloud engineering.
 
-- 🎓 **Education:** Master RSD, USTHB
+- 🎓 **Education:** Master’s Degree in Networks and Distributed Systems, USTHB (in progress)
 - 🔭 **Interests:** DevOps, Cloud Engineering, Observability
 
 ---
