@@ -1,13 +1,14 @@
 <div align="center">
 
-# Mohamed Oussama 
+# Mohamed Oussama Selatnia
 
 ### Aspiring DevOps & Cloud Engineer • Master’s Student in RSD @ USTHB
 
 *Learning to build, deploy and observe reliable systems*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/www.linkedin.com/in/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/VOTRE-IDENTIFIANT)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oussama.selatnia011@gmail.com)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=cHbELM8AAAAJ)
 
 ![Profile views](https://komarev.com/ghpvc/?username=OussamaSelatnia&style=for-the-badge&color=0e75b6)
 
@@ -18,8 +19,9 @@
 ## About Me
 
 I’m a Master’s student in RSD at USTHB (Algiers), focused on DevOps and cloud engineering.
+
 - 🎓 **Education:** Master RSD, USTHB
-- 🔭 **Interests:** DevOps, Cloud Engineering, Observability 
+- 🔭 **Interests:** DevOps, Cloud Engineering, Observability
 
 ---
 
@@ -80,10 +82,13 @@ I’m a Master’s student in RSD at USTHB (Algiers), focused on DevOps and clou
 
 ## Projects & Research
 
+*Automatic Resource Provisioning for High-Load Microservices Infrastructure*
+
+---
 **Bachelor’s Final Year Project (DevOps)**
 <!-- Ajoutez : titre, objectif, outils utilisés, lien vers le dépôt -->
 
-
+---
 
 ## GitHub Activity
 
